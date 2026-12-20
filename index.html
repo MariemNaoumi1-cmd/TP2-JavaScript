@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP2 JavaScript</title>
+</head>
+<body>
+
+    <h1>TP2 - JavaScript</h1>
+
+    <h2>Les fonctions JavaScript</h2>
+
+    <p>Ouvrir la console avec F12.</p>
+
+    <button onclick="executer(1)">Exercice 1</button>
+    <button onclick="executer(2)">Exercice 2</button>
+    <button onclick="executer(3)">Exercice 3</button>
+    <button onclick="executer(4)">Exercice 4</button>
+    <button onclick="executer(5)">Exercice 5</button>
+
+    <script>
+        function executer(numero) {
+            console.clear();
+            import("./exercice" + numero + ".js?v=" + Date.now());
+        }
+    </script>
+
+</body>
+</html>
